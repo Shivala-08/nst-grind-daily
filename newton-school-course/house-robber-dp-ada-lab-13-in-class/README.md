@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `unlyned2ahcf`  
-**Submission Time:** 2026-12-07T06:34:23.633Z  
+**Submission Time:** 2026-12-07T06:34:35.626Z  
 
 ## Problem Statement
 
@@ -42,7 +42,7 @@ Possible combination will be: 2 + 9 + 1 = 12.
 ## Solution
 
 ```py
-def rob(nums):
+def rob(nums: list[int]):
 ```
 
 ---

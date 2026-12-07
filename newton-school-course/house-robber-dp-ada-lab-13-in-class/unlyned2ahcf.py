@@ -1,1 +1,1 @@
-def rob(nums):
+def rob(nums: list[int]):
