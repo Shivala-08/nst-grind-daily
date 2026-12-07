@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `15paczaglt73`  
-**Submission Time:** 2026-12-07T06:30:24.459Z  
+**Submission Time:** 2026-12-07T06:32:25.095Z  
 
 ## Problem Statement
 
@@ -40,16 +40,12 @@ Here Fibonacci[0] = 0 and Fibonacci[7] = 13.
 ## Solution
 
 ```py
-def fib(n: int) -> int:
-    if n <= 1:
+def fib(n:int) -> int:
+    if n<=1:
         return n
-
-    prev2, prev1 = 0, 1
-    for _ in range(2, n + 1):
-        curr = prev1 + prev2
-        prev2, prev1 = prev1, curr
-
-    return prev1
+    prev2,prev1 = 0,1
+    for i in range(2,n+1):
+        curr = prev2+prev1
 ```
 
 ---
