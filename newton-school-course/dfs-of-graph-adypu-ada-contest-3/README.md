@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `59c0j9lv3uac`  
-**Submission Time:** 2026-12-07T04:13:20.978Z  
+**Submission Time:** 2026-12-07T04:13:45.411Z  
 
 ## Problem Statement
 
@@ -44,12 +44,6 @@ Thus dfs will be 0 2 4 3 1.
 ## Solution
 
 ```py
-import sys
-
-# Increase recursion limit for deep/skewed graphs up to n = 10^5
-sys.setrecursionlimit(200000)
-
-
 def dfsOfGraph(n, edges):
     # Build adjacency list for an undirected graph
     adj = [[] for _ in range(n)]

@@ -1,9 +1,3 @@
-import sys
-
-# Increase recursion limit for deep/skewed graphs up to n = 10^5
-sys.setrecursionlimit(200000)
-
-
 def dfsOfGraph(n, edges):
     # Build adjacency list for an undirected graph
     adj = [[] for _ in range(n)]
