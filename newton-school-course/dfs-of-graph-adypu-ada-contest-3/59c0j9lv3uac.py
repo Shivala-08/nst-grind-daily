@@ -1,5 +1,4 @@
 def dfsOfGraph(n, edges):
-    # Build adjacency list for an undirected graph
     adj = [[] for _ in range(n)]
     for u, v in edges:
         adj[u].append(v)
@@ -8,15 +7,18 @@ def dfsOfGraph(n, edges):
     visited = [False] * n
     result = []
 
-    def dfs(node):
-        visited[node] = True
-        result.append(node)
-        for neighbor in adj[node]:
-            if not visited[neighbor]:
-                dfs(neighbor)
-
-    # Start traversal from node 0 (as shown in the example)
     if n > 0:
-        dfs(0)
+        stack = [0]
+        while stack:
+            node = stack.pop()
+            if visited[node]:
+                continue
+            visited[node] = True
+            result.append(node)
+
+            # Reverse so the first neighbor in adj[node] is popped next
+            for neighbor in reversed(adj[node]):
+                if not visited[neighbor]:
+                    stack.append(neighbor)
 
     return result
