@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `59c0j9lv3uac`  
-**Submission Time:** 2026-12-07T04:17:53.262Z  
+**Submission Time:** 2026-12-07T04:19:39.686Z  
 
 ## Problem Statement
 
@@ -47,14 +47,18 @@ Thus dfs will be 0 2 4 3 1.
 def dfsOfGraph(n, edges):
     adj = [[] for _ in range(n)]
     for u, v in edges:
-        adj[u].append(v)
-        adj[v].append(u)
+        if u != v:
+            adj[u].append(v)
+            adj[v].append(u)
 
     visited = [False] * n
     result = []
 
-    if n > 0:
-        stack = [0]
+    for start in range(n):
+        if visited[start]:
+            continue
+
+        stack = [start]
         while stack:
             node = stack.pop()
             if visited[node]:
@@ -62,7 +66,6 @@ def dfsOfGraph(n, edges):
             visited[node] = True
             result.append(node)
 
-            # Reverse so the first neighbor in adj[node] is popped next
             for neighbor in reversed(adj[node]):
                 if not visited[neighbor]:
                     stack.append(neighbor)
