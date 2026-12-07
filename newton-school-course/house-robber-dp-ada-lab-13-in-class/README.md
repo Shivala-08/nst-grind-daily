@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `unlyned2ahcf`  
-**Submission Time:** 2026-12-07T06:34:58.312Z  
+**Submission Time:** 2026-12-07T06:35:32.867Z  
 
 ## Problem Statement
 
@@ -46,6 +46,10 @@ def rob(nums: list[int]) -> int:
     prev2 = 0
     prev1 = 0
     for money in nums:
+        curr = max(prev1,prev2+money)
+        prev2 = prev1
+        prev1 = curr
+    return prev1
 ```
 
 ---
