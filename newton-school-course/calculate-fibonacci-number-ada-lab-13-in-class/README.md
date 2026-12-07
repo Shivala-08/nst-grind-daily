@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `15paczaglt73`  
-**Submission Time:** 2026-12-07T06:32:25.095Z  
+**Submission Time:** 2026-12-07T06:32:41.086Z  
 
 ## Problem Statement
 
@@ -46,6 +46,8 @@ def fib(n:int) -> int:
     prev2,prev1 = 0,1
     for i in range(2,n+1):
         curr = prev2+prev1
+        prev2,prev1 = prev1,curr
+    return prev1
 ```
 
 ---
