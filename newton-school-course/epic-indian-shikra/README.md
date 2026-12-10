@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:59:43.884Z  
+**Submission Time:** 2026-12-10T19:59:55.734Z  
 
 ## Problem Statement
 
@@ -63,7 +63,7 @@ INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 Select 
 name,salary
 CASE
-WHEN salary >= 50000 Then 'High Salary'
+    WHEN salary >= 50000 Then 'High Salary'
 ELSE 'Low Salary'
 END as 'category-salary'
 from Employees;
