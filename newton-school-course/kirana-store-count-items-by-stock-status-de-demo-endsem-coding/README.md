@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T20:54:03.640Z  
+**Submission Time:** 2026-12-10T20:54:07.735Z  
 
 ## Problem Statement
 
@@ -133,7 +133,7 @@ The hidden tests use different data.
 
 ```js
 select 
-SUM(case when packs*pack_size>reorder_at then 1 else 0 END) as 'LOW',
+SUM(case when packs*pack_size<reorder_at then 1 else 0 END) as 'LOW',
 SUM(case when packs*pack_size>reorder_at then 1 else 0 END) as 'OK',
 ```
 
