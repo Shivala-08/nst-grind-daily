@@ -40,7 +40,7 @@ CREATE TABLE orders (
     order_date DATE
 );
 
-INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
+INSERT INTO orders (order_id, customer, amount, order_date) VALUES
 (101, 'Aman',  5000, '2024-01-10'),
 (102, 'Rahul', 3000, '2024-02-15'),
 (103, 'Aman',  7000, '2024-03-20'),

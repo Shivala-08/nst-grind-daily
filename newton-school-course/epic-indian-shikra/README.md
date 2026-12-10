@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T20:04:57.855Z  
+**Submission Time:** 2026-12-10T20:05:04.985Z  
 
 ## Problem Statement
 
@@ -54,7 +54,7 @@ CREATE TABLE orders (
     order_date DATE
 );
 
-INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
+INSERT INTO orders (order_id, customer, amount, order_date) VALUES
 (101, 'Aman',  5000, '2024-01-10'),
 (102, 'Rahul', 3000, '2024-02-15'),
 (103, 'Aman',  7000, '2024-03-20'),
