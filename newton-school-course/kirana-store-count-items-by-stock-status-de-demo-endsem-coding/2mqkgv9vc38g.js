@@ -1,1 +1,1 @@
-select
+select (case when )

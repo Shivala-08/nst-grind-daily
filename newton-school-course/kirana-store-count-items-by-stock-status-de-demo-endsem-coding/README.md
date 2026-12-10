@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T20:51:19.375Z  
+**Submission Time:** 2026-12-10T20:52:30.447Z  
 
 ## Problem Statement
 
@@ -132,7 +132,7 @@ The hidden tests use different data.
 ## Solution
 
 ```js
-select
+select (case when )
 ```
 
 ---
