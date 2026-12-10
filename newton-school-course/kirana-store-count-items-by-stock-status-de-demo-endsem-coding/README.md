@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T21:01:17.675Z  
+**Submission Time:** 2026-12-10T21:01:45.013Z  
 
 ## Problem Statement
 
@@ -132,12 +132,13 @@ The hidden tests use different data.
 ## Solution
 
 ```js
-select 
-stock_status(packs,pack_size,reorder_at) as status,
-count(*) AS items
-from items
-Group BY stock_status(packs*pack_size,reorder_at)
-Order by status asc;
+-- Using the pre-defined helper function
+SELECT
+    stock_status(packs * pack_size, reorder_at) AS status,
+    COUNT(*) AS items
+FROM items
+GROUP BY stock_status(packs * pack_size, reorder_at)
+ORDER BY status ASC;
 ```
 
 ---
