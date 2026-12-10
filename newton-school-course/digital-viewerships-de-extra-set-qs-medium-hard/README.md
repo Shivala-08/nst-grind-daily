@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `mvvirn8ml2py`  
-**Submission Time:** 2026-12-10T20:28:50.773Z  
+**Submission Time:** 2026-12-10T20:29:21.846Z  
 
 ## Problem Statement
 
@@ -96,6 +96,7 @@ Sample Output
 select 
 sum(case when device_type = 'laptop' then 1 else 0) as "laptop_views"
 sum(case when device_type = 'phone' then 1 when device_type = 'tablet' else 0 ) as "mobile_views"
+from viewership
 ```
 
 ---
