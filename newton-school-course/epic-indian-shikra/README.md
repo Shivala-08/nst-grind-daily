@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T20:04:21.339Z  
+**Submission Time:** 2026-12-10T20:04:25.915Z  
 
 ## Problem Statement
 
@@ -38,7 +38,7 @@ CREATE TABLE employees (
     hire_date DATE
 );
 
-INSERT INTO college_employees (emp_id, name, department, salary, hire_date) VALUES
+INSERT INTO employees (emp_id, name, department, salary, hire_date) VALUES
 (1, 'Aman',  'IT',    50000, '2023-01-15'),
 (2, 'Rahul', 'HR',    35000, '2022-05-10'),
 (3, 'Priya', 'IT',    65000, '2021-08-20'),
