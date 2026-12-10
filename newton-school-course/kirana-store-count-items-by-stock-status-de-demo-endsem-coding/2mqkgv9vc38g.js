@@ -1,2 +1,2 @@
 select 
-stock_status()
+stock_status(packs,pack_size,reoder_at)
