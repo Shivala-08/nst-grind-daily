@@ -1,15 +1,15 @@
 -- Clean up if already created
-DROP TABLE IF EXISTS college_orders CASCADE;
-DROP TABLE IF EXISTS college_employees CASCADE;
-DROP TABLE IF EXISTS college_departments CASCADE;
+DROP TABLE IF EXISTS orders CASCADE;
+DROP TABLE IF EXISTS employees CASCADE;
+DROP TABLE IF EXISTS departments CASCADE;
 
 -- 1. Create and seed Departments
-CREATE TABLE college_departments (
+CREATE TABLE departments (
     dept_id INT PRIMARY KEY,
     department VARCHAR(50) NOT NULL
 );
 
-INSERT INTO college_departments (dept_id, department) VALUES
+INSERT INTO departments (dept_id, department) VALUES
 (1, 'IT'),
 (2, 'HR'),
 (3, 'Sales'),
