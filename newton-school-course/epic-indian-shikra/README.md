@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:55:02.899Z  
+**Submission Time:** 2026-12-10T19:55:37.347Z  
 
 ## Problem Statement
 
@@ -12,24 +12,25 @@ untitled
 ## Solution
 
 ```js
-DROP SCHEMA IF EXISTS de_prep CASCADE;
-CREATE SCHEMA de_prep;
-SET search_path TO de_prep;
+-- Clean up if already created
+DROP TABLE IF EXISTS college_orders CASCADE;
+DROP TABLE IF EXISTS college_employees CASCADE;
+DROP TABLE IF EXISTS college_departments CASCADE;
 
 -- 1. Create and seed Departments
-CREATE TABLE departments (
+CREATE TABLE college_departments (
     dept_id INT PRIMARY KEY,
     department VARCHAR(50) NOT NULL
 );
 
-INSERT INTO departments (dept_id, department) VALUES
+INSERT INTO college_departments (dept_id, department) VALUES
 (1, 'IT'),
 (2, 'HR'),
 (3, 'Sales'),
 (4, 'Marketing');
 
 -- 2. Create and seed Employees
-CREATE TABLE employees (
+CREATE TABLE college_employees (
     emp_id INT PRIMARY KEY,
     name VARCHAR(50) NOT NULL,
     department VARCHAR(50),
@@ -37,7 +38,7 @@ CREATE TABLE employees (
     hire_date DATE
 );
 
-INSERT INTO employees (emp_id, name, department, salary, hire_date) VALUES
+INSERT INTO college_employees (emp_id, name, department, salary, hire_date) VALUES
 (1, 'Aman',  'IT',    50000, '2023-01-15'),
 (2, 'Rahul', 'HR',    35000, '2022-05-10'),
 (3, 'Priya', 'IT',    65000, '2021-08-20'),
@@ -46,14 +47,14 @@ INSERT INTO employees (emp_id, name, department, salary, hire_date) VALUES
 (6, 'Arjun', 'IT',    50000, '2024-01-10');
 
 -- 3. Create and seed Orders
-CREATE TABLE orders (
+CREATE TABLE college_orders (
     order_id INT PRIMARY KEY,
     customer VARCHAR(50) NOT NULL,
     amount NUMERIC(10, 2),
     order_date DATE
 );
 
-INSERT INTO orders (order_id, customer, amount, order_date) VALUES
+INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 (101, 'Aman',  5000, '2024-01-10'),
 (102, 'Rahul', 3000, '2024-02-15'),
 (103, 'Aman',  7000, '2024-03-20'),
