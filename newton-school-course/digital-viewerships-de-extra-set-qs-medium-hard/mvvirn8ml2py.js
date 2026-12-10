@@ -1,4 +1,4 @@
-select 
-sum(case when device_type = 'laptop' then 1 else 0) as laptop_views,
-SUM(case when device_type = 'phone' then 1 when device_type = 'tablet' else 0 ) as mobile_views
-from viewership;
+SELECT
+    SUM(CASE WHEN device_type = 'laptop' THEN 1 ELSE 0 END) AS laptop_views,
+    SUM(CASE WHEN device_type IN ('phone', 'tablet') THEN 1 ELSE 0 END) AS mobile_views
+FROM viewership;
