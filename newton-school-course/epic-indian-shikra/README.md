@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T20:01:09.396Z  
+**Submission Time:** 2026-12-10T20:01:18.211Z  
 
 ## Problem Statement
 
@@ -65,7 +65,7 @@ name,salary,
 CASE
     WHEN salary >= 50000 Then 'High Salary'
 ELSE 'Low Salary'
-END as 'category-salary'
+END as "category-salary"
 from Employees;
 ```
 
