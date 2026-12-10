@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T20:59:48.522Z  
+**Submission Time:** 2026-12-10T21:00:11.363Z  
 
 ## Problem Statement
 
@@ -134,6 +134,8 @@ The hidden tests use different data.
 ```js
 select 
 stock_status(packs,pack_size,reoder_at) as status,
+count(*) AS items
+from items
 ```
 
 ---
