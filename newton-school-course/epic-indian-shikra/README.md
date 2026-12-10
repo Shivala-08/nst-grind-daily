@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:55:51.066Z  
+**Submission Time:** 2026-12-10T19:57:57.080Z  
 
 ## Problem Statement
 
@@ -60,6 +60,7 @@ INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 (103, 'Aman',  7000, '2024-03-20'),
 (104, 'Priya', 2000, '2024-03-25'),
 (105, 'Rahul', 4000, '2024-04-10');
+Select
 ```
 
 ---

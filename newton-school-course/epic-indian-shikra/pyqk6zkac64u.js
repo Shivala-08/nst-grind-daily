@@ -46,3 +46,4 @@ INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 (103, 'Aman',  7000, '2024-03-20'),
 (104, 'Priya', 2000, '2024-03-25'),
 (105, 'Rahul', 4000, '2024-04-10');
+Select
