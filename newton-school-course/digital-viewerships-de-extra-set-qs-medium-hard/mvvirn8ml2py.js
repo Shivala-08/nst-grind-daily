@@ -1,2 +1,3 @@
 select 
-sum()
+sum(case when device_type = 'laptop' then 1 else 0) as "laptop_views"
+sum(case when device_type = 'mobile' then )
