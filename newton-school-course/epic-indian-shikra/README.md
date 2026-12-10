@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:58:17.246Z  
+**Submission Time:** 2026-12-10T19:58:51.415Z  
 
 ## Problem Statement
 
@@ -62,6 +62,8 @@ INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 (105, 'Rahul', 4000, '2024-04-10');
 Select 
 name,salary
+CASE
+WHEN salary >= 50000 Then 'High Salary'
 ```
 
 ---
