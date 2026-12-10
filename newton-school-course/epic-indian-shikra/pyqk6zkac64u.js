@@ -1,0 +1,48 @@
+-- Drop tables if they already exist (useful for resetting the practice environment)
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS employees;
+DROP TABLE IF EXISTS departments;
+
+-- 1. Create and seed Departments
+CREATE TABLE departments (
+    dept_id INT PRIMARY KEY,
+    department VARCHAR(50) NOT NULL
+);
+
+INSERT INTO departments (dept_id, department) VALUES
+(1, 'IT'),
+(2, 'HR'),
+(3, 'Sales'),
+(4, 'Marketing');
+
+-- 2. Create and seed Employees
+CREATE TABLE employees (
+    emp_id INT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    department VARCHAR(50),
+    salary NUMERIC(10, 2),
+    hire_date DATE
+);
+
+INSERT INTO employees (emp_id, name, department, salary, hire_date) VALUES
+(1, 'Aman',  'IT',    50000, '2023-01-15'),
+(2, 'Rahul', 'HR',    35000, '2022-05-10'),
+(3, 'Priya', 'IT',    65000, '2021-08-20'),
+(4, 'Neha',  'Sales', 40000, '2023-03-12'),
+(5, 'Karan', 'HR',    45000, '2022-11-01'),
+(6, 'Arjun', 'IT',    50000, '2024-01-10');
+
+-- 3. Create and seed Orders
+CREATE TABLE orders (
+    order_id INT PRIMARY KEY,
+    customer VARCHAR(50) NOT NULL,
+    amount NUMERIC(10, 2),
+    order_date DATE
+);
+
+INSERT INTO orders (order_id, customer, amount, order_date) VALUES
+(101, 'Aman',  5000, '2024-01-10'),
+(102, 'Rahul', 3000, '2024-02-15'),
+(103, 'Aman',  7000, '2024-03-20'),
+(104, 'Priya', 2000, '2024-03-25'),
+(105, 'Rahul', 4000, '2024-04-10');
