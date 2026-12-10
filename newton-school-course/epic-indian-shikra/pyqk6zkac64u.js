@@ -47,4 +47,4 @@ INSERT INTO college_orders (order_id, customer, amount, order_date) VALUES
 (104, 'Priya', 2000, '2024-03-25'),
 (105, 'Rahul', 4000, '2024-04-10');
 Select 
-name,sa
+name,salary
