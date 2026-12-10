@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `mvvirn8ml2py`  
-**Submission Time:** 2026-12-10T20:28:32.268Z  
+**Submission Time:** 2026-12-10T20:28:50.773Z  
 
 ## Problem Statement
 
@@ -95,7 +95,7 @@ Sample Output
 ```js
 select 
 sum(case when device_type = 'laptop' then 1 else 0) as "laptop_views"
-sum(case when device_type = 'mobile' then 1 when device_type = 'tablet' else 0 ) as "mobile_views"
+sum(case when device_type = 'phone' then 1 when device_type = 'tablet' else 0 ) as "mobile_views"
 ```
 
 ---
