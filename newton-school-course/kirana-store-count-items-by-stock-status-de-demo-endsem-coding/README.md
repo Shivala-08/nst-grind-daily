@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T21:00:11.363Z  
+**Submission Time:** 2026-12-10T21:00:35.104Z  
 
 ## Problem Statement
 
@@ -136,6 +136,7 @@ select
 stock_status(packs,pack_size,reoder_at) as status,
 count(*) AS items
 from items
+Group BY stock_status(packs*pack_size,)
 ```
 
 ---
