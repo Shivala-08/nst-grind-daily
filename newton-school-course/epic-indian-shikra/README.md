@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:53:32.903Z  
+**Submission Time:** 2026-12-10T19:53:44.278Z  
 
 ## Problem Statement
 
@@ -12,11 +12,6 @@ untitled
 ## Solution
 
 ```js
--- Drop tables if they already exist (useful for resetting the practice environment)
-DROP TABLE IF EXISTS orders;
-DROP TABLE IF EXISTS employees;
-DROP TABLE IF EXISTS departments;
-
 -- 1. Create and seed Departments
 CREATE TABLE departments (
     dept_id INT PRIMARY KEY,

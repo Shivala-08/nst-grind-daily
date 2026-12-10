@@ -1,8 +1,3 @@
--- Drop tables if they already exist (useful for resetting the practice environment)
-DROP TABLE IF EXISTS orders;
-DROP TABLE IF EXISTS employees;
-DROP TABLE IF EXISTS departments;
-
 -- 1. Create and seed Departments
 CREATE TABLE departments (
     dept_id INT PRIMARY KEY,
