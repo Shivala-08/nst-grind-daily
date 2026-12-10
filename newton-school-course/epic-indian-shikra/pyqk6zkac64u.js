@@ -51,3 +51,5 @@ name,salary
 CASE
 WHEN salary >= 50000 Then 'High Salary'
 ELSE 'Low Salary'
+END as 'category-salary'
+from Employees;
