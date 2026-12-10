@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T20:54:15.669Z  
+**Submission Time:** 2026-12-10T20:54:19.845Z  
 
 ## Problem Statement
 
@@ -135,7 +135,6 @@ The hidden tests use different data.
 select 
 SUM(case when packs*pack_size<reorder_at then 1 else 0 END) as 'LOW',
 SUM(case when packs*pack_size>reorder_at then 1 else 0 END) as 'OK',
-SUM
 ```
 
 ---
