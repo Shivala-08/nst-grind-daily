@@ -16,7 +16,7 @@ INSERT INTO college_departments (dept_id, department) VALUES
 (4, 'Marketing');
 
 -- 2. Create and seed Employees
-CREATE TABLE college_employees (
+CREATE TABLE employees (
     emp_id INT PRIMARY KEY,
     name VARCHAR(50) NOT NULL,
     department VARCHAR(50),
