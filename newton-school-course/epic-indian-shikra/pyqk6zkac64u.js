@@ -1,3 +1,7 @@
+DROP SCHEMA IF EXISTS de_prep CASCADE;
+CREATE SCHEMA de_prep;
+SET search_path TO de_prep;
+
 -- 1. Create and seed Departments
 CREATE TABLE departments (
     dept_id INT PRIMARY KEY,

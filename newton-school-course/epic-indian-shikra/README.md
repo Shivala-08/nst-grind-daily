@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T19:53:44.278Z  
+**Submission Time:** 2026-12-10T19:55:00.143Z  
 
 ## Problem Statement
 
@@ -12,6 +12,10 @@ untitled
 ## Solution
 
 ```js
+DROP SCHEMA IF EXISTS de_prep CASCADE;
+CREATE SCHEMA de_prep;
+SET search_path TO de_prep;
+
 -- 1. Create and seed Departments
 CREATE TABLE departments (
     dept_id INT PRIMARY KEY,
