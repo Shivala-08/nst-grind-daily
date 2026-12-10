@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `mvvirn8ml2py`  
-**Submission Time:** 2026-12-10T20:25:56.988Z  
+**Submission Time:** 2026-12-10T20:26:41.433Z  
 
 ## Problem Statement
 
@@ -93,7 +93,8 @@ Sample Output
 ## Solution
 
 ```js
-select
+select 
+sum()
 ```
 
 ---
