@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pyqk6zkac64u`  
-**Submission Time:** 2026-12-10T20:04:25.915Z  
+**Submission Time:** 2026-12-10T20:04:31.698Z  
 
 ## Problem Statement
 
@@ -47,7 +47,7 @@ INSERT INTO employees (emp_id, name, department, salary, hire_date) VALUES
 (6, 'Arjun', 'IT',    50000, '2024-01-10');
 
 -- 3. Create and seed Orders
-CREATE TABLE college_orders (
+CREATE TABLE orders (
     order_id INT PRIMARY KEY,
     customer VARCHAR(50) NOT NULL,
     amount NUMERIC(10, 2),
