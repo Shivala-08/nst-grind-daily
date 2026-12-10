@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-10T20:54:59.140Z  
+**Submission Time:** 2026-12-10T20:55:18.685Z  
 
 ## Problem Statement
 
@@ -136,7 +136,8 @@ select
 SUM(case when packs*pack_size<reorder_at then 1 else 0 END) as 'LOW',
 SUM(case when packs*pack_size>reorder_at then 1 else 0 END) as 'OK',
 SUM(case when packs = 0 then 1 else 0 END) as 'OUT'
-from
+from items,
+group by
 ```
 
 ---
