@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-11T01:40:14.699Z  
+**Submission Time:** 2026-12-11T01:40:20.265Z  
 
 ## Problem Statement
 
@@ -137,7 +137,7 @@ case when packs*pack_size<=reorder_at then 'LOW'
 when packs*pack_size<=0 then 'OUT'
 when packs*pack_size>=reorder_at then 'OK'
 END as status,
-count()
+count(*) as items
 from items
 group by case when packs*pack_size<=reorder_at then 'LOW'
 when packs*pack_size<=0 then 'OUT'
