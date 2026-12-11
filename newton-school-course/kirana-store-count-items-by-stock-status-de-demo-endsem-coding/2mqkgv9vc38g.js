@@ -1,3 +1,3 @@
 select 
-case when packs*pack_size<=0 then 'LOW'
+case when packs*pack_size<=reorder then 'LOW'
 when packs*pack_size
