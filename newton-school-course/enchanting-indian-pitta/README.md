@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ug8qgnc3pu8u`  
-**Submission Time:** 2026-12-11T08:37:01.534Z  
+**Submission Time:** 2026-12-11T08:37:37.833Z  
 
 ## Problem Statement
 
@@ -17,7 +17,7 @@ db.inventory.find({
 });
 db.inventory.updateMany({
     {quantity: {$lt:10}},
-    
+    {$set: {update:"restock"}}
 })
 ```
 
