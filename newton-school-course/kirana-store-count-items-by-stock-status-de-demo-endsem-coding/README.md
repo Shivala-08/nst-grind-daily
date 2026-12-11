@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-11T01:36:40.585Z  
+**Submission Time:** 2026-12-11T01:36:53.180Z  
 
 ## Problem Statement
 
@@ -133,7 +133,7 @@ The hidden tests use different data.
 
 ```js
 select 
-case when packs*pack_size<=0 then
+case when packs*pack_size<=0 then 1 else 0 end
 ```
 
 ---
