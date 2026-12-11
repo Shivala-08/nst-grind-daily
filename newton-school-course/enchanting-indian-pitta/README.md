@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ug8qgnc3pu8u`  
-**Submission Time:** 2026-12-11T08:36:28.025Z  
+**Submission Time:** 2026-12-11T08:36:39.844Z  
 
 ## Problem Statement
 
@@ -13,7 +13,7 @@ untitled
 
 ```js
 db.inventory.find({
-    quantity:{quantity:$10}
+    quantity:{$lt:10}
 });
 db.inventory.updateMany({
     quantity: {$lt:
