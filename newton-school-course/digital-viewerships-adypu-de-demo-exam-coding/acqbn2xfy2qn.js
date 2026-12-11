@@ -1,9 +1,4 @@
 SELECT
-    platform,
-    COUNT(*) AS total_views,
-    SUM(CASE
-        WHEN status = 'Success' THEN 1
-        ELSE 0
-    END) AS successful_views
-FROM viewership
-GROUP BY platform;
+    SUM(CASE WHEN device_type = 'laptop' THEN 1 ELSE 0 END) AS laptop_reviews,
+    SUM(CASE WHEN device_type IN ('tablet', 'phone') THEN 1 ELSE 0 END) AS mobile_views
+FROM viewership;

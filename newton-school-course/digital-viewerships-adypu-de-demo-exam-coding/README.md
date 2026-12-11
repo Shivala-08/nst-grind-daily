@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `acqbn2xfy2qn`  
-**Submission Time:** 2026-12-11T07:48:38.839Z  
+**Submission Time:** 2026-12-11T07:49:06.121Z  
 
 ## Problem Statement
 
@@ -94,14 +94,9 @@ Sample Output
 
 ```js
 SELECT
-    platform,
-    COUNT(*) AS total_views,
-    SUM(CASE
-        WHEN status = 'Success' THEN 1
-        ELSE 0
-    END) AS successful_views
-FROM viewership
-GROUP BY platform;
+    SUM(CASE WHEN device_type = 'laptop' THEN 1 ELSE 0 END) AS laptop_reviews,
+    SUM(CASE WHEN device_type IN ('tablet', 'phone') THEN 1 ELSE 0 END) AS mobile_views
+FROM viewership;
 ```
 
 ---
