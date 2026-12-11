@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `acqbn2xfy2qn`  
-**Submission Time:** 2026-12-11T07:51:10.880Z  
+**Submission Time:** 2026-12-11T07:52:15.780Z  
 
 ## Problem Statement
 
@@ -95,7 +95,7 @@ Sample Output
 ```js
 SELECT
     SUM(CASE WHEN device_type = 'laptop' THEN 1 ELSE 0 END) AS laptop_reviews,
-    SUM(CASE WHEN device_type = 'tablet' OR device_type = 'phone'THEN 1 ELSE 0 END) AS mobile_views
+    SUM(CASE WHEN device_type IN ('tablet', 'phone') THEN 1 ELSE 0 END) AS mobile_views
 FROM viewership;
 ```
 
