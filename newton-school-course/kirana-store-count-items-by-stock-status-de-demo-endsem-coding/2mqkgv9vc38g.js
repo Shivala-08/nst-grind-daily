@@ -8,4 +8,4 @@ from items
 group by case when packs*pack_size<=reorder_at then 'LOW'
 when packs*pack_size<=0 then 'OUT'
 when packs*pack_size>=reorder_at then 'OK'
-Order by status
+Order by status ;
