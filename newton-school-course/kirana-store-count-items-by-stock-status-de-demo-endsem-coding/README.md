@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-11T01:40:56.743Z  
+**Submission Time:** 2026-12-11T01:41:20.344Z  
 
 ## Problem Statement
 
@@ -132,18 +132,22 @@ The hidden tests use different data.
 ## Solution
 
 ```js
-select 
-case when packs*pack_size<=reorder_at then 'LOW'
-when packs*pack_size<=0 then 'OUT'
-when packs*pack_size>=reorder_at then 'OK'
-END as status,
-count(*) as items
-from items
-group by case when packs*pack_size<=reorder_at then 'LOW'
-when packs*pack_size<=0 then 'OUT'
-when packs*pack_size>=reorder_at then 'OK'
-END
-Order by status ;
+-- Using CASE WHEN directly
+SELECT
+    CASE
+        WHEN packs * pack_size <= 0 THEN 'OUT'
+        WHEN packs * pack_size <= reorder_at THEN 'LOW'
+        ELSE 'OK'
+    END AS status,
+    COUNT(*) AS items
+FROM items
+GROUP BY
+    CASE
+        WHEN packs * pack_size <= 0 THEN 'OUT'
+        WHEN packs * pack_size <= reorder_at THEN 'LOW'
+        ELSE 'OK'
+    END
+ORDER BY status ASC;
 ```
 
 ---
