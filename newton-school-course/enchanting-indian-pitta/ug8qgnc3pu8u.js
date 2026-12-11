@@ -3,5 +3,5 @@ db.inventory.find({
 });
 db.inventory.updateMany({
     {quantity: {$lt:10}},
-    {$set: {update:"restock"}}
+    {$set: {status:"restock"}}
 })
