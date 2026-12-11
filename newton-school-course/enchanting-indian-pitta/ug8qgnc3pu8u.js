@@ -1,3 +1,3 @@
 db.inventory.find({
-    quantity:{$10}
+    quantity:{quantity:$10}
 })
