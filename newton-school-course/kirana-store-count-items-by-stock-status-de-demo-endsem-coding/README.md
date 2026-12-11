@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2mqkgv9vc38g`  
-**Submission Time:** 2026-12-11T01:38:13.050Z  
+**Submission Time:** 2026-12-11T01:38:26.871Z  
 
 ## Problem Statement
 
@@ -133,7 +133,7 @@ The hidden tests use different data.
 
 ```js
 select 
-case when packs*pack_size<=reorder then 'LOW'
+case when packs*pack_size<=reorder_at then 'LOW'
 when packs*pack_size
 ```
 
