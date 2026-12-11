@@ -2,5 +2,5 @@ db.inventory.find({
     quantity:{$lt:10}
 });
 db.inventory.updateMany({
-    quantity: {$lt:
+    quantity: {$lt:10}
 })
