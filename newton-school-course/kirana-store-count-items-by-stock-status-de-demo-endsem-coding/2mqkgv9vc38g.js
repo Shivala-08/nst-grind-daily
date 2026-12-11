@@ -1,16 +1,12 @@
--- Using CASE WHEN directly
-SELECT
-    CASE
-        WHEN packs * pack_size <= 0 THEN 'OUT'
-        WHEN packs * pack_size <= reorder_at THEN 'LOW'
-        ELSE 'OK'
-    END AS status,
-    COUNT(*) AS items
-FROM items
-GROUP BY
-    CASE
-        WHEN packs * pack_size <= 0 THEN 'OUT'
-        WHEN packs * pack_size <= reorder_at THEN 'LOW'
-        ELSE 'OK'
-    END
-ORDER BY status ASC;
+select 
+case when packs*pack_size<=reorder_at then 'LOW'
+when packs*pack_size<=0 then 'OUT'
+when packs*pack_size>=reorder_at then 'OK'
+END as status,
+count(*) as items
+from items
+group by case when packs*pack_size<=reorder_at then 'LOW'
+when packs*pack_size<=0 then 'OUT'
+when packs*pack_size>=reorder_at then 'OK'
+END
+Order by status ;
