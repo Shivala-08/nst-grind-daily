@@ -1,6 +1,6 @@
 static int SecondFastest(int[] laps)
     {
-        int max = 0;
+        int max = ;
         int sec = 0;
         for (int i =0;i<laps.Length;i++){
             if (laps[i]<max){
