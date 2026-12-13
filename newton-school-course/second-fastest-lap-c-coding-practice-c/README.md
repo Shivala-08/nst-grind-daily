@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `30wbxo9112m5`  
-**Submission Time:** 2026-12-13T20:41:10.174Z  
+**Submission Time:** 2026-12-13T20:41:13.360Z  
 
 ## Problem Statement
 
@@ -40,7 +40,7 @@ The fastest time is 48. It appears twice but counts as one time. The next fastes
 static int SecondFastest(int[] laps)
     {
         int max = laps.max();
-        return max
+        return max;
     }
 
     // ================================================================
