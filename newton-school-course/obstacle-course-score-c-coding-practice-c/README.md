@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `qm0wbq5pcid1`  
-**Submission Time:** 2026-12-13T20:38:25.519Z  
+**Submission Time:** 2026-12-13T20:38:37.601Z  
 
 ## Problem Statement
 
@@ -55,9 +55,10 @@ static int GetPoints(int[] steps)
                 count+=100;
                 break
             }else{
-                count+=
+                count+=-50;
+                break
             }
-        }
+        }return count
     }
 
     // ================================================================
