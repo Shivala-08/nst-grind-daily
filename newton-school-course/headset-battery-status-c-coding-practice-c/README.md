@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `lfavw0jsq1bq`  
-**Submission Time:** 2026-12-13T17:01:18.016Z  
+**Submission Time:** 2026-12-13T17:01:25.841Z  
 
 ## Problem Statement
 
@@ -45,11 +45,11 @@ Explanation
 static string GetStatus(int percent)
     {
         if (percent <=20){
-            return "Low"
+            return "Low";
         } else if (percent >=80){
-            return "Full"
+            return "Full";
         }else{
-            return "Medium"
+            return "Medium";
         }
     }
 
