@@ -5,7 +5,7 @@ static int BestRun(int[] results)
             if (results[i]>max){
                 max = results[i];
             }
-        }return max;
+        };
     }
 
     static int TotalResult(int[] results)
