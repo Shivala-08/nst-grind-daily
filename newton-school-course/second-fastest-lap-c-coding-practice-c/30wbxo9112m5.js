@@ -1,6 +1,7 @@
 static int SecondFastest(int[] laps)
     {
-        int max = laps.max()
+        int max = laps.max();
+        return max
     }
 
     // ================================================================
