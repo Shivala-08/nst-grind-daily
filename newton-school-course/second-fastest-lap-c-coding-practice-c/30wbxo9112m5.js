@@ -1,4 +1,5 @@
-static int SecondFastest(int[] laps)
+using system.Linq
+    static int SecondFastest(int[] laps)
     {
         int max = laps.Max();
         return max;
