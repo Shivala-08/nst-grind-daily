@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fp5y5sbm4zjy`  
-**Submission Time:** 2026-12-13T17:38:26.974Z  
+**Submission Time:** 2026-12-13T17:38:52.627Z  
 
 ## Problem Statement
 
@@ -41,7 +41,7 @@ The readings match in frames 1, 3 and 4 (3 = 3, 5 = 5, 2 = 2), so 3 frames match
 static int CountMatches(int[] first, int[] second)
     {
         int count = 0;
-        for (int i = 0 ; i<=first.Length; i++){
+        for (int i = 0 ; i<first.Length; i++){
             if (first[i]==second[i]){
                 count+=1;
             }

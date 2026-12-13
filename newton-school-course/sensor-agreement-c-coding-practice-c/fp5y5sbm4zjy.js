@@ -1,7 +1,7 @@
 static int CountMatches(int[] first, int[] second)
     {
         int count = 0;
-        for (int i = 0 ; i<=first.Length; i++){
+        for (int i = 0 ; i<first.Length; i++){
             if (first[i]==second[i]){
                 count+=1;
             }
