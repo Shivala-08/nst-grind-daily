@@ -11,7 +11,7 @@ static int SecondFastest(int[] laps)
             }
         }if(laps.length==1){
             return -1;
-        }
+        }else if 
     }
 
     // ================================================================
