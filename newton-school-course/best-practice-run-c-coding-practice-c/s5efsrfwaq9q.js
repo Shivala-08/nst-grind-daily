@@ -1,0 +1,21 @@
+static int BestRun(int[] results)
+    {
+        // write your code here
+    }
+
+    static int TotalResult(int[] results)
+    {
+        
+    }
+
+    // ================================================================
+    // QUICK DOCUMENTATION (read only, you do not need to change this)
+    // ================================================================
+    // Working with arrays
+    // results.Length gives how many items the array has.
+    // results[0] is the first item, results[results.Length - 1] is the last.
+    //
+    // Example:
+    // int[] marks = { 4, 9, 2 };
+    // int count = marks.Length;   // 3
+    // int first = marks[0];       // 4
