@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6upg22pwz32h`  
-**Submission Time:** 2026-12-13T21:18:27.420Z  
+**Submission Time:** 2026-12-13T21:18:41.332Z  
 
 ## Problem Statement
 
@@ -41,7 +41,18 @@ The first box covers x from 0 to 4 and y from 0 to 3. The second box starts at (
 ```js
 static bool IsColliding(int x1, int y1, int w1, int h1, int x2, int y2, int w2, int h2)
     {
-        
+        static bool IsColliding(int x1, int y1, int w1, int h1, int x2, int y2, int w2, int h2)
+{
+    int right1 = x1 + w1;
+    int top1 = y1 + h1;
+    int right2 = x2 + w2;
+    int top2 = y2 + h2;
+
+    bool overlapsX = x1 < right2 && x2 < right1;
+    bool overlapsY = y1 < top2 && y2 < top1;
+
+    return overlapsX && overlapsY;
+}
     }
 
     // ================================================================
