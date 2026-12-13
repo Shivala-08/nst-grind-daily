@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `94wee7a4oq8g`  
-**Submission Time:** 2026-12-13T17:09:27.533Z  
+**Submission Time:** 2026-12-13T17:13:34.877Z  
 
 ## Problem Statement
 
@@ -36,10 +36,22 @@ x = -3 lies between -3 and 3, and z = 2 lies between -3 and 3, so the player is 
 ## Solution
 
 ```js
-static bool IsInside(int x, int z, int half)
-{
-    return (x >= -half && x <= half) && (z >= -half && z <= half);
-}
+static string IsInside(int x, int z, int half)
+    {
+        if ((x>= -1 * half && x<=half) && (z>= -1 * half && z<=half)){
+            return "Inside";
+        } else{
+            return "Outside";
+        }
+    }
+
+    // ================================================================
+    // QUICK DOCUMENTATION (read only, you do not need to change this)
+    // ================================================================
+    // Combining conditions
+    // && means "and": true only when both sides are true.
+    // || means "or": true when at least one side is true.
+    // Example: if (score > 50 && lives > 0) { ... }
 ```
 
 ---
