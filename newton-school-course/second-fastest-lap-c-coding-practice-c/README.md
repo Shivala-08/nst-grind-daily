@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `30wbxo9112m5`  
-**Submission Time:** 2026-12-13T20:54:15.381Z  
+**Submission Time:** 2026-12-13T20:58:08.062Z  
 
 ## Problem Statement
 
@@ -39,20 +39,7 @@ The fastest time is 48. It appears twice but counts as one time. The next fastes
 ```js
 static int SecondFastest(int[] laps)
     {
-        int max = laps[0];
-        int sec = laps[0];
-        for (int i =0;i<laps.Length;i++){
-            if (laps[i]<max){
-                max = laps[i];
-            }
-            if (laps[i]<sec && laps[i]!=max){
-                sec =laps[i];
-            }
-        }if(laps.Length==1 ||laps[0]==laps[1] ){
-            return -1;
-        }else{
-            return sec;
-        }
+        int[] 
     }
 
     // ================================================================
