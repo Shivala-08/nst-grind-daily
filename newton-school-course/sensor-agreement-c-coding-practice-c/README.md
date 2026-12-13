@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fp5y5sbm4zjy`  
-**Submission Time:** 2026-12-13T17:30:02.197Z  
+**Submission Time:** 2026-12-13T17:34:13.744Z  
 
 ## Problem Statement
 
@@ -40,7 +40,7 @@ The readings match in frames 1, 3 and 4 (3 = 3, 5 = 5, 2 = 2), so 3 frames match
 ```js
 static int CountMatches(int[] first, int[] second)
     {
-        
+        for ()
     }
 
     // ================================================================
