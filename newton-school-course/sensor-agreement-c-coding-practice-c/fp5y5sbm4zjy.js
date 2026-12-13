@@ -1,6 +1,12 @@
 static int CountMatches(int[] first, int[] second)
     {
-        for (int i = 0 ; i<=)
+        int count = 0;
+        for (int i = 0 ; i<=first.length; i++){
+            if (first[i]==second[i]){
+                count+=1;
+            }
+        }
+        return count
     }
 
     // ================================================================
