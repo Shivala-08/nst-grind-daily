@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `94wee7a4oq8g`  
-**Submission Time:** 2026-12-13T17:06:49.689Z  
+**Submission Time:** 2026-12-13T17:06:52.301Z  
 
 ## Problem Statement
 
@@ -41,7 +41,7 @@ static bool IsInside(int x, int z, int half)
         if (x>= -half && x<=half) && (y>= -half && y<=half){
             return "Inside";
         } else{
-            return "Outside"
+            return "Outside";
         }
     }
 
