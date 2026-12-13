@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `30wbxo9112m5`  
-**Submission Time:** 2026-12-13T20:48:26.467Z  
+**Submission Time:** 2026-12-13T20:48:48.537Z  
 
 ## Problem Statement
 
@@ -42,10 +42,10 @@ static int SecondFastest(int[] laps)
         int max = laps[0];
         int sec = laps[0];
         for (int i =0;i<laps.Length;i++){
-            if (laps[i]>max){
+            if (laps[i]<max){
                 max = laps[i];
             }
-            if (laps[i]>sec && laps[i]!=max){
+            if (laps[i]<sec && laps[i]!=max){
                 sec =laps[i];
             }
         }return sec;
