@@ -11,7 +11,7 @@ static int GetPoints(int[] steps)
                 count+=-50;
                 break
             }
-        }return count
+        }return count;
     }
 
     // ================================================================
