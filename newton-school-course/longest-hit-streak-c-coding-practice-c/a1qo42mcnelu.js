@@ -2,7 +2,9 @@ static int LongestStreak(int[] shots)
     {
         int count = 0;
         int max = 0;
-        for (int i = 0,i<shots.Length)
+        for (int i = 0;i<shots.Length;i++){
+            
+        }
     }
 
     // ================================================================

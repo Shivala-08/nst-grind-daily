@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `a1qo42mcnelu`  
-**Submission Time:** 2026-12-13T17:48:59.400Z  
+**Submission Time:** 2026-12-13T17:49:18.986Z  
 
 ## Problem Statement
 
@@ -41,7 +41,9 @@ static int LongestStreak(int[] shots)
     {
         int count = 0;
         int max = 0;
-        for (int i = 0,i<shots.Length)
+        for (int i = 0;i<shots.Length;i++){
+            
+        }
     }
 
     // ================================================================
