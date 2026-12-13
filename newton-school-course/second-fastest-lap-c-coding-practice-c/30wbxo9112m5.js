@@ -1,6 +1,6 @@
-static int[] SecondFastest(int[] laps)
+static int SecondFastest(int[] laps)
     {
-        int[] lapsi = Array.sort(laps);
+        int[] lapsi = Array.Sort(laps);
         return lapsi[1];
     }
 
