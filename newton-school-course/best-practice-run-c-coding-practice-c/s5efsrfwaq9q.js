@@ -5,7 +5,7 @@ static int BestRun(int[] results)
         for (int i = 0; i<results.Length;i++){
             if (results[i]>max){
                 max = results[i];
-                maxi = i
+                maxi = i;
 
             }
         }return maxi;
