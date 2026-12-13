@@ -10,7 +10,7 @@ static int LongestStreak(int[] shots)
                     count = max;
                 }
             }
-        }return max
+        }return max;
     }
 
     // ================================================================
