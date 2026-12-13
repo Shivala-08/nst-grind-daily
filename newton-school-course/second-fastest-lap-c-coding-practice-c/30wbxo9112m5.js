@@ -9,9 +9,11 @@ static int SecondFastest(int[] laps)
             if (laps[i]<sec && laps[i]!=max){
                 sec =laps[i];
             }
-        }if(laps.length==1){
+        }if(laps.length==1 ||laps[0]==laps[1] ){
             return -1;
-        }else if 
+        }else{
+            return sec
+        }
     }
 
     // ================================================================
