@@ -3,10 +3,10 @@ static int SecondFastest(int[] laps)
         int max = laps[0];
         int sec = laps[0];
         for (int i =0;i<laps.Length;i++){
-            if (laps[i]<max){
+            if (laps[i]<=max){
                 max = laps[i];
             }
-            if (laps[i]<sec && laps[i]!=max){
+            if (laps[i]<=sec && laps[i]!=max){
                 sec =laps[i];
             }
         }return sec;
