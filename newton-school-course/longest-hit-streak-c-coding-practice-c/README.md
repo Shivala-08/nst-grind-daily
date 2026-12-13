@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `a1qo42mcnelu`  
-**Submission Time:** 2026-12-13T17:58:05.329Z  
+**Submission Time:** 2026-12-13T17:59:24.368Z  
 
 ## Problem Statement
 
@@ -40,9 +40,9 @@ Shots 4, 5 and 6 are three hits in a row. No longer run of hits exists.
 static int LongestStreak(int[] shots)
     {
         int count = 0;
-        
-        for (int i = 1;i<shots.Length;i++){
-            if (shots[i-1]==shots[i]){
+        int max = 0;
+        for (int i = 0;i<shots.Length;i++){
+            if (shots[i]==1){
                 ;
                 Console.WriteLine(count);
             }
