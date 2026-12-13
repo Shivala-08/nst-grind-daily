@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s5efsrfwaq9q`  
-**Submission Time:** 2026-12-13T17:42:41.298Z  
+**Submission Time:** 2026-12-13T17:43:15.192Z  
 
 ## Problem Statement
 
@@ -50,7 +50,10 @@ static int BestRun(int[] results)
 
     static int TotalResult(int[] results)
     {
-        
+        int tot = 0;
+        for (int i = 0;i<results.Length;i++){
+            
+        }
     }
 
     // ================================================================
