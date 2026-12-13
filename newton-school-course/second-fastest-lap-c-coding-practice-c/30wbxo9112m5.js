@@ -1,4 +1,4 @@
-using system.Linq
+using system.Linq;
     static int SecondFastest(int[] laps)
     {
         int max = laps.Max();
