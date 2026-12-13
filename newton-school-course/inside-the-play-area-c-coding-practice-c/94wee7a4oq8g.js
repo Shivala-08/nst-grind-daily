@@ -1,6 +1,6 @@
 static bool IsInside(int x, int z, int half)
     {
-        if ((x>= -1 * half && x<=half) && (y>= -1 * half && y<=half)){
+        if ((x>= -1 * half && x<=half) && (z>= -1 * half && z<=half)){
             return "Inside";
         } else{
             return "Outside";
