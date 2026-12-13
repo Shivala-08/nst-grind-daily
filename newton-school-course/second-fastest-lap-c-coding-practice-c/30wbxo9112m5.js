@@ -8,8 +8,8 @@ static int SecondFastest(int[] laps)
             }
             if (laps[i]>sec && laps[i]!=max){
                 sec =laps[i];
-            }return sec;
-        }
+            }
+        }return sec;
     }
 
     // ================================================================
