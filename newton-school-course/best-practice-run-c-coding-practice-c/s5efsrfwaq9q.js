@@ -8,7 +8,7 @@ static int BestRun(int[] results)
                 maxi = i;
 
             }
-        } return maxi;
+        } return max;
     }
 
     static int TotalResult(int[] results)

@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s5efsrfwaq9q`  
-**Submission Time:** 2026-12-13T17:47:31.621Z  
+**Submission Time:** 2026-12-13T17:47:41.105Z  
 
 ## Problem Statement
 
@@ -53,7 +53,7 @@ static int BestRun(int[] results)
                 maxi = i;
 
             }
-        } return maxi;
+        } return max;
     }
 
     static int TotalResult(int[] results)
