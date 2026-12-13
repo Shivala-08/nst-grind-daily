@@ -12,7 +12,7 @@ static int SecondFastest(int[] laps)
         }if(laps.length==1 ||laps[0]==laps[1] ){
             return -1;
         }else{
-            return sec
+            return sec;
         }
     }
 
