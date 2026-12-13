@@ -7,8 +7,8 @@ static int BestRun(int[] results)
     {
         int tot = 0;
         for (int i = 0;i<results.Length;i++){
-            
-        }
+            tot += results[i];
+        }return tot;
     }
 
     // ================================================================
