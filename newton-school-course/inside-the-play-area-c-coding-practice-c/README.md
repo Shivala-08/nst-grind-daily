@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `94wee7a4oq8g`  
-**Submission Time:** 2026-12-13T17:06:06.854Z  
+**Submission Time:** 2026-12-13T17:06:32.338Z  
 
 ## Problem Statement
 
@@ -39,7 +39,9 @@ x = -3 lies between -3 and 3, and z = 2 lies between -3 and 3, so the player is 
 static bool IsInside(int x, int z, int half)
     {
         if (x>= -half && x<=half) && (y>= -half && y<=half){
-            return 
+            return "Inside";
+        } else{
+            return "Outside"
         }
     }
 
