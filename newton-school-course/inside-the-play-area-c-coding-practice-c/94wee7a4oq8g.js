@@ -3,7 +3,7 @@ static string IsInside(int x, int z, int half)
         if ((x>= -1 * half && x<=half) && (z>= -1 * half && z<=half)){
             return true;
         } else{
-            return "Outside";
+            return false;
         }
     }
 
