@@ -4,7 +4,7 @@ static int LongestStreak(int[] shots)
         int max = 0;
         for (int i = 1;i<shots.Length;i++){
             if (shots[i-1]==shots[i]){
-                count+=
+                count+=1
             }
         }
     }
