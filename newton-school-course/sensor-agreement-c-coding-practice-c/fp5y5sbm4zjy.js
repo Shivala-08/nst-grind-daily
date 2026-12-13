@@ -1,6 +1,6 @@
 static int CountMatches(int[] first, int[] second)
     {
-        for ()
+        for (int i)
     }
 
     // ================================================================
