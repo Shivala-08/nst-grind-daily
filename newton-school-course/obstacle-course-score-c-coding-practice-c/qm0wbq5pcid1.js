@@ -1,6 +1,16 @@
 static int GetPoints(int[] steps)
     {
-        
+        count = 0;
+        for(int i = 0; i<steps.Length;i++){
+            if (steps[i]==0){
+                count+=-1;
+            }else if (steps[i]==1){
+                count+=100;
+                break
+            }else{
+                count+=
+            }
+        }
     }
 
     // ================================================================
