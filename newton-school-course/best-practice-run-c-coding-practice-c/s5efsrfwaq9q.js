@@ -1,6 +1,11 @@
 static int BestRun(int[] results)
     {
-        // write your code here
+        int max = results[0];
+        for (int i = 0; i<results.Length;i++){
+            if (results[i]>max){
+                max = results[i];
+            }
+        }return max;
     }
 
     static int TotalResult(int[] results)

@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s5efsrfwaq9q`  
-**Submission Time:** 2026-12-13T17:43:42.877Z  
+**Submission Time:** 2026-12-13T17:45:08.882Z  
 
 ## Problem Statement
 
@@ -45,7 +45,12 @@ The highest result is 7. Runs 3 and 4 both have it, so the earliest, run 3, is r
 ```js
 static int BestRun(int[] results)
     {
-        // write your code here
+        int max = results[0];
+        for (int i = 0; i<results.Length;i++){
+            if (results[i]>max){
+                max = results[i];
+            }
+        }return max;
     }
 
     static int TotalResult(int[] results)
