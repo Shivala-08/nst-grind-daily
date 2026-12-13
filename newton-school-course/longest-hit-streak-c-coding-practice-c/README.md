@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `a1qo42mcnelu`  
-**Submission Time:** 2026-12-13T17:56:43.660Z  
+**Submission Time:** 2026-12-13T17:56:54.085Z  
 
 ## Problem Statement
 
@@ -46,7 +46,7 @@ static int LongestStreak(int[] shots)
                 count+=1;
                 Console.WriteLine(count);
             }
-        }
+        }return count;
     }
 
     // ================================================================

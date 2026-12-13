@@ -7,7 +7,7 @@ static int LongestStreak(int[] shots)
                 count+=1;
                 Console.WriteLine(count);
             }
-        }
+        }return count;
     }
 
     // ================================================================
