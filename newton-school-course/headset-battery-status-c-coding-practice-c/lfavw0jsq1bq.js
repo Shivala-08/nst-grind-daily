@@ -1,6 +1,12 @@
 static string GetStatus(int percent)
     {
-        
+        if (percent <=20){
+            return "Low"
+        } else if (percent >=80){
+            return "Full"
+        }else{
+            return "Medium"
+        }
     }
 
     // ================================================================

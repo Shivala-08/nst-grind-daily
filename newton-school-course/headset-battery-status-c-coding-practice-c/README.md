@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `lfavw0jsq1bq`  
-**Submission Time:** 2026-12-13T16:59:41.096Z  
+**Submission Time:** 2026-12-13T17:01:05.491Z  
 
 ## Problem Statement
 
@@ -44,7 +44,13 @@ Explanation
 ```js
 static string GetStatus(int percent)
     {
-        
+        if (percent <=20){
+            return "Low"
+        } else if (percent >=80){
+            return "Full"
+        }else{
+            return "Medium"
+        }
     }
 
     // ================================================================
