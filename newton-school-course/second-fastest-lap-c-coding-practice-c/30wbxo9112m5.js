@@ -6,6 +6,9 @@ static int SecondFastest(int[] laps)
             if (laps[i]>max){
                 max = laps[i];
             }
+            if (laps[i]>sec && laps[i]!=max){
+                sec =laps[i];
+            }return sec;
         }
     }
 
