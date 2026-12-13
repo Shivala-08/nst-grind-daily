@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `qm0wbq5pcid1`  
-**Submission Time:** 2026-12-13T20:39:16.328Z  
+**Submission Time:** 2026-12-13T20:39:20.277Z  
 
 ## Problem Statement
 
@@ -47,7 +47,7 @@ Three normal steps give -3 and crossing the finish line gives +100, so the total
 ```js
 static int GetPoints(int[] steps)
     {
-        count = 0;
+        int count = 0;
         for(int i = 0; i<steps.Length;i++){
             if (steps[i]==0){
                 count+=-1;
