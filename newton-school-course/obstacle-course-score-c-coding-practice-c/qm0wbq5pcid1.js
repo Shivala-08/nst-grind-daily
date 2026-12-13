@@ -6,10 +6,10 @@ static int GetPoints(int[] steps)
                 count+=-1;
             }else if (steps[i]==1){
                 count+=100;
-                break
+                break;
             }else{
                 count+=-50;
-                break
+                break;
             }
         }return count;
     }
