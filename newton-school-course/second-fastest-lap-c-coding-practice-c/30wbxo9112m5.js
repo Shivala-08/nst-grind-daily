@@ -3,7 +3,9 @@ static int SecondFastest(int[] laps)
         int max = laps[0];
         int sec = laps[0];
         for (int i =0;i<laps.Length;i++){
-            if 
+            if (laps[i]>max){
+                max = laps[i];
+            }
         }
     }
 
