@@ -1,6 +1,7 @@
 static int SecondFastest(int[] laps)
     {
-        int[] 
+        int[] lapsi = laps.sort;
+        return lapsi;
     }
 
     // ================================================================
