@@ -1,6 +1,6 @@
 static int SecondFastest(int[] laps)
     {
-        int max = laps.max();
+        int max = laps.Max();
         return max;
     }
 
