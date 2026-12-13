@@ -1,7 +1,7 @@
 static int SecondFastest(int[] laps)
     {
         int[] lapsi = laps.Sort();
-        return lapsi;
+        return lapsi[1];
     }
 
     // ================================================================
