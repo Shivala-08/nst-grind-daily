@@ -1,6 +1,6 @@
 static int SecondFastest(int[] laps)
     {
-        return laps.Sort
+        return Array.Sort(laps)[1]
     }
 
     // ================================================================
