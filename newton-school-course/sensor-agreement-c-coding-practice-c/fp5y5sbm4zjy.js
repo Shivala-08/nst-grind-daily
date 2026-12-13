@@ -6,7 +6,7 @@ static int CountMatches(int[] first, int[] second)
                 count+=1;
             }
         }
-        return count
+        return count;
     }
 
     // ================================================================

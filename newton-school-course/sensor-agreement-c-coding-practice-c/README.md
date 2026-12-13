@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fp5y5sbm4zjy`  
-**Submission Time:** 2026-12-13T17:37:47.044Z  
+**Submission Time:** 2026-12-13T17:37:59.837Z  
 
 ## Problem Statement
 
@@ -46,7 +46,7 @@ static int CountMatches(int[] first, int[] second)
                 count+=1;
             }
         }
-        return count
+        return count;
     }
 
     // ================================================================
