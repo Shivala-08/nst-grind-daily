@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `30wbxo9112m5`  
-**Submission Time:** 2026-12-13T20:50:38.889Z  
+**Submission Time:** 2026-12-13T20:51:36.379Z  
 
 ## Problem Statement
 
@@ -47,7 +47,7 @@ static int SecondFastest(int[] laps)
             }
             if (laps[i]<=sec && laps[i]!=max){
                 sec =laps[i];
-            }
+            }return -1;
         }return sec;
     }
 
