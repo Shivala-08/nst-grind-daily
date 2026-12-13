@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `94wee7a4oq8g`  
-**Submission Time:** 2026-12-13T17:05:11.373Z  
+**Submission Time:** 2026-12-13T17:05:19.777Z  
 
 ## Problem Statement
 
@@ -38,7 +38,7 @@ x = -3 lies between -3 and 3, and z = 2 lies between -3 and 3, so the player is 
 ```js
 static bool IsInside(int x, int z, int half)
     {
-        if (x>-)
+        if (x>=())
     }
 
     // ================================================================
