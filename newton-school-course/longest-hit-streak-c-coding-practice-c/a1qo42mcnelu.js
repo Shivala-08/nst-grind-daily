@@ -6,9 +6,11 @@ static int LongestStreak(int[] shots)
             if (shots[i-1]==shots[i]){
                 count+=1;
             }else{
-                
+                if (count>max){
+                    count = max;
+                }
             }
-        }
+        }return max
     }
 
     // ================================================================

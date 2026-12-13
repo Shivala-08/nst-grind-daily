@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `a1qo42mcnelu`  
-**Submission Time:** 2026-12-13T17:51:25.393Z  
+**Submission Time:** 2026-12-13T17:51:57.701Z  
 
 ## Problem Statement
 
@@ -45,9 +45,11 @@ static int LongestStreak(int[] shots)
             if (shots[i-1]==shots[i]){
                 count+=1;
             }else{
-                
+                if (count>max){
+                    count = max;
+                }
             }
-        }
+        }return max
     }
 
     // ================================================================
