@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `30wbxo9112m5`  
-**Submission Time:** 2026-12-14T07:54:01.844Z  
+**Submission Time:** 2026-12-14T07:54:29.782Z  
 
 ## Problem Statement
 
@@ -41,7 +41,7 @@ static int SecondFastest(int[] laps){
     Array.Sort(laps);
     for (int i = 0;i<laps.Length;i++){
         if (laps[i]!=laps[0]){
-            return laps[1];
+            return laps[i];
         }else{
         return -1;
     }
