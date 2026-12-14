@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s5efsrfwaq9q`  
-**Submission Time:** 2026-12-13T17:48:12.036Z  
+**Submission Time:** 2026-12-14T07:47:05.329Z  
 
 ## Problem Statement
 
@@ -46,14 +46,10 @@ The highest result is 7. Runs 3 and 4 both have it, so the earliest, run 3, is r
 static int BestRun(int[] results)
     {
         int max = results[0];
-        int maxi  = 0;
-        for (int i = 0; i<results.Length;i++){
-            if (results[i]>max){
-                max = results[i];
-                maxi = i;
-
-            }
-        } return maxi+1;
+        int maxi = 0;
+        for(int i = 0;i<results.Length;i++){
+            
+        }
     }
 
     static int TotalResult(int[] results)
