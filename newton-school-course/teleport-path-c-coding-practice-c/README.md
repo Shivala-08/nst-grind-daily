@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bw6dvy4mdrrv`  
-**Submission Time:** 2026-12-14T09:05:58.272Z  
+**Submission Time:** 2026-12-14T09:06:30.345Z  
 
 ## Problem Statement
 
@@ -58,7 +58,7 @@ static int MinTeleports(int[] positions, int maxDist)
                 break;
             }
         }
-    }
+    }return teleports;
 }
 ```
 
