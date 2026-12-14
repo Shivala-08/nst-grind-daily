@@ -10,6 +10,6 @@ static int MinTeleports(int[] positions, int maxDist)
             }else{
                 break;
             }
-        }
+        } 
     }return teleports;
 }
