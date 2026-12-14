@@ -3,7 +3,11 @@ static int BestRun(int[] results)
         int max = results[0];
         int maxi = 0;
         for(int i = 0;i<results.Length;i++){
-            if 
+            if (results[i]>max){
+                max = results[i];
+                maxi = i;
+            
+            }
         }
     }
 
