@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s5efsrfwaq9q`  
-**Submission Time:** 2026-12-14T07:47:05.329Z  
+**Submission Time:** 2026-12-14T07:47:13.942Z  
 
 ## Problem Statement
 
@@ -48,7 +48,7 @@ static int BestRun(int[] results)
         int max = results[0];
         int maxi = 0;
         for(int i = 0;i<results.Length;i++){
-            
+            if 
         }
     }
 
