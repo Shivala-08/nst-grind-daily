@@ -3,9 +3,9 @@ static int SecondFastest(int[] laps){
     for (int i = 0;i<laps.Length;i++){
         if (laps[i]!=laps[0]){
             return laps[1];
-        }
-    }else{
+        }else{
         return -1;
+    }
     }
 }
 
