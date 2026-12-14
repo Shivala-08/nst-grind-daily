@@ -4,5 +4,7 @@ static bool IsColliding(int x1, int y1, int w1, int h1, int x2, int y2, int w2, 
     int right2 = x2+w2;
     int top1 = y1+h1;
     int top2 = y2+h2;
-    bool o1 = x<right2&&
+    bool o1 = x1<right2 && x2<right1;
+    bool o2 = y1<top2 && y2<top1;
+    return o1 && o2
 }
