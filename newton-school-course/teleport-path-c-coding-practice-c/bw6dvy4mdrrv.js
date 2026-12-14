@@ -7,6 +7,8 @@ static int MinTeleports(int[] positions, int maxDist)
         for(int j = i+1 ; j<positions.Length;j++){
             if (positions[j]-positions[i]<= maxDist){
                 furthest = j;
+            }else{
+                break;
             }
         }
     }

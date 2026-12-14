@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bw6dvy4mdrrv`  
-**Submission Time:** 2026-12-14T09:05:48.273Z  
+**Submission Time:** 2026-12-14T09:05:58.272Z  
 
 ## Problem Statement
 
@@ -54,6 +54,8 @@ static int MinTeleports(int[] positions, int maxDist)
         for(int j = i+1 ; j<positions.Length;j++){
             if (positions[j]-positions[i]<= maxDist){
                 furthest = j;
+            }else{
+                break;
             }
         }
     }
