@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bw6dvy4mdrrv`  
-**Submission Time:** 2026-12-14T09:08:49.742Z  
+**Submission Time:** 2026-12-14T09:09:03.934Z  
 
 ## Problem Statement
 
@@ -67,7 +67,9 @@ static int MinTeleports(int[] positions, int maxDist)
             }
         }
 
-        if (f)
+        if (furthest==i){
+            return -1
+        }
     }
 
     return teleports;

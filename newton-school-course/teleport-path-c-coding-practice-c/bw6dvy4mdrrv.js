@@ -20,7 +20,9 @@ static int MinTeleports(int[] positions, int maxDist)
             }
         }
 
-        if (f)
+        if (furthest==i){
+            return -1
+        }
     }
 
     return teleports;
