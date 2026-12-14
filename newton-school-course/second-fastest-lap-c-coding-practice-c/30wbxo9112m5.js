@@ -1,11 +1,4 @@
-static int SecondFastest(int[] laps){
-    Array.Sort(laps);
-    for (int i = 0;i<laps.Length;i++){
-        if (laps[i]!=laps[0]){
-            return laps[i];
-        }
-    }return -1
-    }
+static int SecondFastest(int[] laps)
      {
         Array.Sort(laps);
         for (int i = 1; i < laps.Length; i++)
