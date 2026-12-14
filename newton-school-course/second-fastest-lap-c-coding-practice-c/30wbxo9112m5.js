@@ -3,11 +3,10 @@ static int SecondFastest(int[] laps){
     for (int i = 0;i<laps.Length;i++){
         if (laps[i]!=laps[0]){
             return laps[i];
-        }else{
-        return -1;
+        }
+    }return -1
     }
-    }
-}
+
 
 
     // ================================================================
