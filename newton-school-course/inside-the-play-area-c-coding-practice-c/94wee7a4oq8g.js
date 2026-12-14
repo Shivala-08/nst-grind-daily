@@ -1,10 +1,10 @@
 static bool IsInside(int x, int z, int half)
     {
-        if ((x>= -half && x<=half) && (z>= -half && z<=half)){
-            return true;
-        } else{
-            return false;
-        }
+       if((x>=-half && x<=half) &&(z>=-half && z<=half)){
+        return true;
+       }else{
+        return false;
+       }
     }
 
     // ================================================================
