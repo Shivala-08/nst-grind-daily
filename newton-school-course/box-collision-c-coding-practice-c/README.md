@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6upg22pwz32h`  
-**Submission Time:** 2026-12-14T08:58:57.515Z  
+**Submission Time:** 2026-12-14T08:59:11.350Z  
 
 ## Problem Statement
 
@@ -47,7 +47,7 @@ static bool IsColliding(int x1, int y1, int w1, int h1, int x2, int y2, int w2, 
     int top2 = y2+h2;
     bool o1 = x1<right2 && x2<right1;
     bool o2 = y1<top2 && y2<top1;
-    return o1 && o2
+    return o1 && o2;
 }
 ```
 
